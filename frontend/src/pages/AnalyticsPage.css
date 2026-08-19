@@ -1,0 +1,4 @@
+.analytics-summary { margin-bottom: var(--space-xl); }
+.charts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-lg); }
+.chart-card h3 { font-size: var(--fs-sm); font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px; margin-bottom: var(--space-lg); }
+@media (max-width: 768px) { .charts-grid { grid-template-columns: 1fr; } }

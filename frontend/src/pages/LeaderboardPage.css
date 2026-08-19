@@ -1,0 +1,32 @@
+.your-rank { color: var(--text-secondary); margin-bottom: var(--space-xl); font-size: var(--fs-sm); }
+.your-rank .accent { color: var(--neon-green); font-family: var(--font-display); font-size: var(--fs-lg); }
+
+.podium { display: flex; justify-content: center; align-items: flex-end; gap: var(--space-md); margin-bottom: var(--space-2xl); padding-top: var(--space-xl); }
+.podium-item { text-align: center; position: relative; }
+.podium-medal { font-size: 2rem; margin-bottom: var(--space-sm); }
+.podium-avatar { width: 50px; height: 50px; border-radius: 50%; border: 3px solid var(--neon-green); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-lg); background: rgba(0,255,136,0.1); color: var(--neon-green); margin: 0 auto var(--space-sm); }
+.podium-name { font-weight: 700; font-size: var(--fs-sm); margin-bottom: 2px; }
+.podium-xp { font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--neon-cyan); }
+.podium-acc { font-size: var(--fs-xs); color: var(--text-muted); }
+.podium-base { width: 120px; margin-top: var(--space-sm); border-radius: var(--radius-md) var(--radius-md) 0 0; }
+.rank-1 .podium-base { background: linear-gradient(180deg, rgba(255,215,0,0.3), rgba(255,215,0,0.05)); }
+.rank-2 .podium-base { background: linear-gradient(180deg, rgba(192,192,192,0.3), rgba(192,192,192,0.05)); }
+.rank-3 .podium-base { background: linear-gradient(180deg, rgba(205,127,50,0.3), rgba(205,127,50,0.05)); }
+
+.lb-table { overflow-x: auto; padding: 0; }
+.lb-header, .lb-row { display: grid; grid-template-columns: 60px 1fr 80px 100px 80px 80px; align-items: center; padding: var(--space-md) var(--space-lg); }
+.lb-header { border-bottom: 1px solid var(--border-glass); font-size: var(--fs-xs); color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+.lb-row { border-bottom: 1px solid rgba(255,255,255,0.02); font-size: var(--fs-sm); transition: background var(--transition-fast); }
+.lb-row:hover { background: rgba(0,255,136,0.03); }
+.lb-row.current-user { background: rgba(0,255,136,0.06); border-left: 3px solid var(--neon-green); }
+.lb-rank { font-family: var(--font-mono); font-weight: 700; }
+.lb-name { font-weight: 600; }
+.lb-xp { font-family: var(--font-mono); color: var(--neon-cyan); }
+.lb-acc { color: var(--neon-green); }
+.lb-scenarios { color: var(--text-muted); }
+
+@media (max-width: 640px) {
+  .lb-header, .lb-row { grid-template-columns: 40px 1fr 60px 80px; }
+  .lb-acc, .lb-scenarios { display: none; }
+  .podium-base { width: 80px; }
+}

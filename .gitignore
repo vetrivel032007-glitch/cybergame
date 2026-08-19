@@ -1,0 +1,11 @@
+node_modules/
+.env
+dist/
+build/
+*.pyc
+__pycache__/
+ml/models/*.joblib
+ml/models/*.pkl
+ml/datasets/*.csv
+.DS_Store
+*.log

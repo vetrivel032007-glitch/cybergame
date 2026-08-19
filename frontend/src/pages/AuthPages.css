@@ -1,0 +1,97 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xl);
+  position: relative;
+}
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  position: relative;
+  z-index: 1;
+}
+.auth-header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+.auth-logo {
+  font-size: 3rem;
+  color: var(--neon-green);
+  filter: drop-shadow(0 0 15px rgba(0, 255, 136, 0.4));
+  margin-bottom: var(--space-md);
+}
+.auth-header h1 {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  margin-bottom: var(--space-xs);
+}
+.auth-header p { color: var(--text-secondary); font-size: var(--fs-sm); }
+.auth-error {
+  background: rgba(255, 68, 68, 0.1);
+  border: 1px solid rgba(255, 68, 68, 0.3);
+  color: var(--neon-red);
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-sm);
+  margin-bottom: var(--space-md);
+  text-align: center;
+}
+.auth-footer-text {
+  text-align: center;
+  margin-top: var(--space-lg);
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+.auth-footer-text a { color: var(--neon-green); font-weight: 600; }
+.demo-credentials {
+  margin-top: var(--space-md);
+  padding: var(--space-md);
+  background: rgba(0, 212, 255, 0.05);
+  border: 1px solid rgba(0, 212, 255, 0.15);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.demo-credentials p {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  margin: 2px 0;
+}
+.quick-demo-btn {
+  background: rgba(0, 255, 136, 0.08);
+  border: 1px solid rgba(0, 255, 136, 0.2);
+  color: var(--neon-green);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.quick-demo-btn:hover {
+  background: rgba(0, 255, 136, 0.18);
+  border-color: var(--neon-green);
+}
+.password-strength {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-xs);
+}
+.strength-bar {
+  flex: 1; height: 4px;
+  background: rgba(255,255,255,0.05);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+.strength-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-base);
+}
+.password-strength span { font-size: var(--fs-xs); }

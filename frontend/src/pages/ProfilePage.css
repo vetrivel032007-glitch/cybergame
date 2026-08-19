@@ -1,0 +1,23 @@
+.profile-grid { display: grid; grid-template-columns: 350px 1fr; gap: var(--space-xl); }
+.profile-main { text-align: center; }
+.profile-avatar-lg { width: 80px; height: 80px; border-radius: 50%; border: 3px solid var(--neon-green); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-2xl); background: rgba(0,255,136,0.1); color: var(--neon-green); margin: 0 auto var(--space-md); }
+.profile-name-row { display: flex; align-items: center; justify-content: center; gap: var(--space-sm); margin-bottom: 4px; }
+.profile-name-row h3 { font-size: var(--fs-lg); }
+.edit-btn { background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 1rem; }
+.edit-btn:hover { color: var(--neon-green); }
+.edit-name { display: flex; gap: var(--space-sm); align-items: center; margin-bottom: var(--space-sm); }
+.edit-name .cyber-input { max-width: 200px; }
+.profile-email { color: var(--text-muted); font-size: var(--fs-sm); margin-bottom: var(--space-md); }
+.profile-level { font-family: var(--font-display); font-size: var(--fs-sm); margin-bottom: var(--space-sm); }
+.profile-badges-count { font-size: var(--fs-sm); color: var(--text-secondary); display: flex; align-items: center; justify-content: center; gap: 4px; margin-bottom: var(--space-lg); }
+.profile-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-sm); text-align: left; }
+.profile-stats > div { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.03); }
+.ps-label { font-size: var(--fs-xs); color: var(--text-muted); }
+.ps-value { font-family: var(--font-mono); font-size: var(--fs-sm); }
+
+.profile-categories { display: flex; flex-direction: column; gap: var(--space-md); }
+.pcat-item { }
+.pcat-header { display: flex; justify-content: space-between; margin-bottom: 4px; font-size: var(--fs-sm); }
+.pcat-detail { font-size: var(--fs-xs); color: var(--text-muted); margin-top: 4px; }
+
+@media (max-width: 768px) { .profile-grid { grid-template-columns: 1fr; } }

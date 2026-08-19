@@ -1,0 +1,10 @@
+.badges-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--space-md); }
+.badge-card { text-align: center; padding: var(--space-lg); transition: all var(--transition-base); }
+.badge-card.locked { opacity: 0.4; filter: grayscale(0.5); }
+.badge-card.earned { border-color: rgba(0,255,136,0.2); }
+.badge-card.earned:hover { box-shadow: 0 0 25px rgba(0,255,136,0.15); }
+.badge-icon { font-size: 2.5rem; margin-bottom: var(--space-sm); }
+.badge-name { font-weight: 700; font-size: var(--fs-sm); margin-bottom: 4px; }
+.badge-desc { font-size: var(--fs-xs); color: var(--text-muted); margin-bottom: var(--space-sm); }
+.earned-tag { background: rgba(0,255,136,0.12); color: var(--neon-green); border-color: rgba(0,255,136,0.3); font-size: var(--fs-xs); }
+.locked-tag { background: rgba(255,255,255,0.03); color: var(--text-muted); border: 1px solid rgba(255,255,255,0.05); font-size: var(--fs-xs); }
